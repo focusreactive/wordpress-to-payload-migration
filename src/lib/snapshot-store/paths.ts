@@ -16,7 +16,7 @@ const FILE_KIND_DIRS: Record<Exclude<SnapshotKind, "probe" | "page">, string> = 
   asset: join(ASSETS_MIRROR_DIR, "media"),
 };
 
-export function pageMirrorPathForRoute(route: string): string {
+function pageMirrorPathForRoute(route: string): string {
   const segments = route
     .split("/")
     .filter(Boolean)
